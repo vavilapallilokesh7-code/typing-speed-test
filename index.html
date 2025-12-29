@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Typing Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <h1 class="title">Typing Speed Test</h1>
+            
+            <!-- Email Input Section -->
+            <div class="email-section">
+                <label for="email-input">Your Email Address:</label>
+                <input type="email" id="email-input" placeholder="Enter your email" required>
+            </div>
+
+            <!-- Paragraph Display -->
+            <div class="paragraph-section">
+                <h2>Type the following text:</h2>
+                <div id="paragraph-display" class="paragraph-display">
+                    The quick brown fox jumps over the lazy dog. This is a typing speed test that will measure your words per minute and accuracy. Focus on typing accurately rather than speed. Good typing skills are essential for productivity and efficiency in today's digital world. Practice makes perfect, so keep typing and improve your skills over time.
+                </div>
+            </div>
+
+            <!-- Timer Display -->
+            <div class="timer-section">
+                <div id="timer-display" class="timer-display">60</div>
+                <span class="timer-label">seconds</span>
+            </div>
+
+            <!-- Typing Input -->
+            <div class="input-section">
+                <textarea 
+                    id="typing-input" 
+                    class="typing-input" 
+                    placeholder="Click 'Start Test' and begin typing here..."
+                    disabled
+                    rows="6"
+                ></textarea>
+            </div>
+
+            <!-- Start Button -->
+            <div class="button-section">
+                <button id="start-btn" class="start-btn">Start Test</button>
+            </div>
+
+            <!-- Results Section -->
+            <div id="results-section" class="results-section hidden">
+                <h2>Test Results</h2>
+                <div class="results-grid">
+                    <div class="result-item">
+                        <span class="result-label">Words Per Minute (WPM):</span>
+                        <span id="wpm-result" class="result-value">0</span>
+                    </div>
+                    <div class="result-item">
+                        <span class="result-label">Accuracy:</span>
+                        <span id="accuracy-result" class="result-value">0%</span>
+                    </div>
+                    <div class="result-item">
+                        <span class="result-label">Total Words Typed:</span>
+                        <span id="words-result" class="result-value">0</span>
+                    </div>
+                    <div class="result-item">
+                        <span class="result-label">Time Taken:</span>
+                        <span id="time-result" class="result-value">60 seconds</span>
+                    </div>
+                </div>
+                <div id="email-status" class="email-status"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
